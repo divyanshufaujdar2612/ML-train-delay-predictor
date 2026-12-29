@@ -1,0 +1,12 @@
+# Only the final table and two small station lists go on GitHub, not the big raw files
+data/*
+!data/station_airport.csv
+!data/station_rain_cells.csv
+!data/processed/
+data/processed/*
+!data/processed/trains_final.csv
+
+website_backup/
+.claude/
+.DS_Store
+__pycache__/
